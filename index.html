@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arcane: The Armour Collector</title>
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+    <div id="game-container">
+        <canvas id="game-canvas"></canvas>
+        <div id="ui-overlay"></div>
+    </div>
+
+    <!-- Core Game Engine -->
+    <script src="src/core/Game.js"></script>
+    <script src="src/core/GameLoop.js"></script>
+    <script src="src/core/StateManager.js"></script>
+    
+    <!-- Physics System -->
+    <script src="src/physics/PhysicsEngine.js"></script>
+    <script src="src/physics/LimbPhysics.js"></script>
+    <script src="src/physics/Collision.js"></script>
+    
+    <!-- Entities -->
+    <script src="src/entities/Character.js"></script>
+    <script src="src/entities/Player.js"></script>
+    <script src="src/entities/Enemy.js"></script>
+    <script src="src/entities/Item.js"></script>
+    
+    <!-- Renderer -->
+    <script src="src/renderer/Renderer.js"></script>
+    <script src="src/renderer/Camera.js"></script>
+    <script src="src/renderer/SpriteManager.js"></script>
+    
+    <!-- UI System -->
+    <script src="src/ui/MenuManager.js"></script>
+    <script src="src/ui/HUD.js"></script>
+    <script src="src/ui/MainMenu.js"></script>
+    
+    <!-- Shop System -->
+    <script src="src/shop/ShopManager.js"></script>
+    <script src="src/shop/Inventory.js"></script>
+    <script src="src/shop/ItemDatabase.js"></script>
+    
+    <!-- Campaign System -->
+    <script src="src/campaign/CampaignManager.js"></script>
+    <script src="src/campaign/LevelManager.js"></script>
+    <script src="src/campaign/MapData.js"></script>
+    
+    <!-- Input System -->
+    <script src="src/input/InputManager.js"></script>
+    
+    <!-- Audio System -->
+    <script src="src/audio/AudioManager.js"></script>
+    
+    <!-- Utils -->
+    <script src="src/utils/Vector2D.js"></script>
+    <script src="src/utils/MathUtils.js"></script>
+    
+    <!-- Initialize Game -->
+    <script src="src/main.js"></script>
+</body>
+</html>
