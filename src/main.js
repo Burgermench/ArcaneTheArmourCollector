@@ -28,6 +28,9 @@ window.addEventListener('load', () => {
     // Initialize game instance
     const game = new Game(canvas, CONFIG);
     
+    // Make game globally accessible
+    window.game = game;
+    
     // Start the game
     game.start();
 });
